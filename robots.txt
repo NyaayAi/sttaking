@@ -1,0 +1,19 @@
+# ===============================
+# Rahu Satta Official - Robots.txt
+# Optimized for Rahu Satta Ranking
+# ===============================
+
+User-agent: *
+Allow: /
+Allow: /blog.php
+Allow: /satta-tips.php
+
+# Sitemap for Rahu Satta
+Sitemap: https://rahusatta.com/sitemap.xml
+
+# Search Engine Specific
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /

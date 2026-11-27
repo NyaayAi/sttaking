@@ -1,0 +1,8 @@
+# ===============================
+# SattaKing555.com - Robots.txt
+# ===============================
+
+User-agent: *
+Allow: /
+
+Sitemap: https://sattaking555.com/sitemap.xml

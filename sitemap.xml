@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+    <!-- Main Pages -->
+    <url>
+        <loc>https://rahusatta.com/</loc>
+        <lastmod>2026-03-14</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://rahusatta.com/about-us</loc>
+        <lastmod>2026-03-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rahusatta.com/how-to-play</loc>
+        <lastmod>2026-03-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rahusatta.com/satta-tips</loc>
+        <lastmod>2026-03-14</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://rahusatta.com/blog</loc>
+        <lastmod>2026-03-14</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://rahusatta.com/faq</loc>
+        <lastmod>2026-03-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://rahusatta.com/contact-us</loc>
+        <lastmod>2026-03-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <!-- Market Specific Pages -->
+    <url><loc>https://rahusatta.com/nabab-satta</loc><lastmod>2026-03-14</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://rahusatta.com/sikandar-satta</loc><lastmod>2026-03-14</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://rahusatta.com/kohinoor-satta</loc><lastmod>2026-03-14</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://rahusatta.com/shri-ram-satta</loc><lastmod>2026-03-14</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://rahusatta.com/neelam-satta</loc><lastmod>2026-03-14</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://rahusatta.com/rahu-satta</loc><lastmod>2026-03-14</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://rahusatta.com/ketu-satta</loc><lastmod>2026-03-14</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://rahusatta.com/sani-maharaj-satta</loc><lastmod>2026-03-14</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+
+    <!-- Legal Pages -->
+    <url><loc>https://rahusatta.com/disclaimer</loc><lastmod>2026-03-14</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+    <url><loc>https://rahusatta.com/privacy-policy</loc><lastmod>2026-03-14</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+    <url><loc>https://rahusatta.com/terms-of-service</loc><lastmod>2026-03-14</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

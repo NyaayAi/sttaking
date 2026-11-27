@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+    <!-- Homepage -->
+    <url>
+        <loc>https://sattaking555.com/</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- Hindi version -->
+    <url>
+        <loc>https://sattaking555.com/hi/</loc>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Search page -->
+    <url>
+        <loc>https://sattaking555.com/search</loc>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- SEO Brand Pages -->
+    <url><loc>https://sattaking555.com/sikandar-satta</loc></url>
+    <url><loc>https://sattaking555.com/fast-satta</loc></url>
+    <url><loc>https://sattaking555.com/desi-satta-hub</loc></url>
+    <url><loc>https://sattaking555.com/maharaja-satta</loc></url>
+    <url><loc>https://sattaking555.com/night-king-satta</loc></url>
+    <url><loc>https://sattaking555.com/kohinoor-satta</loc></url>
+
+    <!-- Game Pages -->
+    <url><loc>https://sattaking555.com/desawar</loc></url>
+    <url><loc>https://sattaking555.com/gali</loc></url>
+    <url><loc>https://sattaking555.com/faridabad</loc></url>
+    <url><loc>https://sattaking555.com/gaziyabad</loc></url>
+</urlset>

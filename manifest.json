@@ -1,0 +1,17 @@
+{
+  "name": "Rahu Satta",
+  "short_name": "Rahu Satta",
+  "description": "Live Rahu Satta Results and Charts",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e27",
+  "theme_color": "#16213e",
+  "icons": [
+    {
+      "src": "/rahusatta.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
